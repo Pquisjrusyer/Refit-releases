@@ -1,6 +1,6 @@
 # Refit
 
-A board for pictures, videos and web pages you want to keep, compare and learn from. For Windows 10 and 11.
+A board for pictures, videos and web pages you want to keep, compare and learn from. Made and tried on Windows 11.
 
 **[Download Refit](https://github.com/Pquisjrusyer/Refit-releases/releases/latest/download/refit.exe)**, put it in a folder of yours and open it. There is nothing to install.
 
